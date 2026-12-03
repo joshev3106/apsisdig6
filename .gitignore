@@ -1,0 +1,6 @@
+build/
+*.out
+obj_dir/
+__pycache__/
+librelane/**/runs/
+result.zip
