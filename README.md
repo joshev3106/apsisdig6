@@ -5,7 +5,7 @@ Tugas Besar Aplikasi Sistem Digital, Tema 05: Arithmetic & Computing Units.
 ## Anggota dan peran
 | Nama | Peran |
 |---|---|
-| (isi) | RTL designer |
+| Joshev Imanuel Vivo Gedoan | RTL designer |
 | (isi) | Verification engineer |
 | (isi) | Physical designer |
 
