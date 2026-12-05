@@ -1,0 +1,21 @@
+
+7. Printing statistics.
+
+=== mult_array ===
+
+   Number of wires:                233
+   Number of wire bits:            872
+   Number of public wires:         233
+   Number of public wire bits:     872
+   Number of ports:                  7
+   Number of port bits:             52
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                444
+     $scopeinfo                      2
+     SB_CARRY                       17
+     SB_DFF                          4
+     SB_DFFESR                      48
+     SB_LUT4                       373
+
