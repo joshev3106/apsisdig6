@@ -1,5 +1,4 @@
 `timescale 1ns/1ps
-
 module array_mult #(parameter N = 12) (
   input  signed [N-1:0]   a, b,
   output        [2*N-1:0] p
@@ -7,7 +6,7 @@ module array_mult #(parameter N = 12) (
   localparam W = 2*N;
   reg [W-1:0] acc, row;
   integer i, j;
-  always @* begin
+  always_comb begin
     acc = {W{1'b0}};
     acc[N]   = 1'b1;                  // koreksi Baugh-Wooley: 2^N + 2^(2N-1)
     acc[W-1] = 1'b1;

@@ -1,0 +1,28 @@
+iverilog '-Wall' '-g2012' design.sv testbench.sv  && unbuffer vvp a.out  
+design.sv:37: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+VCD info: dumpfile dump.vcd opened for output.
+---------------- RINGKASAN (N=12) ----------------
+Total=20011  ARRAY errors=0  BOOTH4 errors=0
+Latensi start->done = 3 siklus (konsisten: ya)
+Done satu siklus: OK | Reset test: OK
+[ARRAY] coverage transisi: 5/5 (IDLE->IDLE, IDLE->LOAD, LOAD->COMPUTE, COMPUTE->DONE, DONE->IDLE)
+[ARRAY]   hit: I>I=40034 I>L=20015 L>C=20014 C>D=20013 D>I=20012
+[ARRAY]   reset dari state: IDLE=3 LOAD=1 COMPUTE=1 DONE=1
+[ARRAY]   error monitor: 0
+[BOOTH4] coverage transisi: 5/5 (IDLE->IDLE, IDLE->LOAD, LOAD->COMPUTE, COMPUTE->DONE, DONE->IDLE)
+[BOOTH4]   hit: I>I=40034 I>L=20015 L>C=20014 C>D=20013 D>I=20012
+[BOOTH4]   reset dari state: IDLE=3 LOAD=1 COMPUTE=1 DONE=1
+[BOOTH4]   error monitor: 0
+PASS
+testbench.sv:158: $finish called at 1200950000 (1ps)
+Creating result.zip...
+  adding: work/ (stored 0%)
+  adding: .bash_logout (stored 0%)
+  adding: .bash_profile (deflated 21%)
+  adding: .bashrc (deflated 23%)
+  adding: ACCELLERA_OVL_VHDL_LIB/ (stored 0%)
+  adding: a.out (deflated 85%)
+  adding: dump.vcd (deflated 82%)
+  adding: run.sh (deflated 34%)
+  adding: design.sv (deflated 67%)
+  adding: testbench.sv (deflated 65%)

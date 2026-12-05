@@ -51,7 +51,6 @@ endmodule
 
 module tb;
   parameter N = 12;                     // lebar bit (genap untuk Booth)
-  parameter NRAND = 20000;              // jumlah vektor acak (N > 8)
   localparam W = 2*N;
 
   reg clk = 0, rst = 1, start = 0;
@@ -143,7 +142,7 @@ module tb;
           rx = i; ry = j; run_one(rx, ry);
         end
     end else begin
-      for (i = 0; i < NRAND; i = i + 1) begin
+      for (i = 0; i < 20000; i = i + 1) begin
         rx = $random; ry = $random; run_one(rx, ry);
       end
     end

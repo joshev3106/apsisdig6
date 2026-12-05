@@ -1,0 +1,12 @@
+{
+  "DESIGN_NAME": "mult_booth4",
+  "VERILOG_FILES": [
+    "dir::../../src/array_mult.sv",
+    "dir::../../src/booth4_mult.sv",
+    "dir::../../src/mult_top.sv",
+    "dir::../../src/mult_array.sv",
+    "dir::../../src/mult_booth4.sv"
+  ],
+  "CLOCK_PERIOD": 40,
+  "CLOCK_PORT": "clk"
+}

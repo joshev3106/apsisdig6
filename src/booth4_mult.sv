@@ -1,5 +1,4 @@
 `timescale 1ns/1ps
-
 module booth4_mult #(parameter N = 12) (
   input  signed [N-1:0]   a, b,
   output        [2*N-1:0] p
@@ -9,7 +8,7 @@ module booth4_mult #(parameter N = 12) (
   wire [N:0] b_ext = {b, 1'b0};
   reg [W-1:0] acc, pp, a1, a2;
   integer k;
-  always @* begin
+  always_comb begin
     a1  = {{N{a[N-1]}}, a};
     a2  = a1 << 1;
     acc = {W{1'b0}};
