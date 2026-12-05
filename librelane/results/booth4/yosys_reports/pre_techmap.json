@@ -1,0 +1,59 @@
+{
+   "creator": "Yosys 0.62 (git sha1 7326bb7d6641500ecb285c291a54a662cb1e76cf, clang++ 21.1.2 -fPIC -O3)",
+   "invocation": "stat -json -liberty /home/hype_g12/apsisdig6/librelane/booth4/runs/RUN_2026-12-05_18-53-00/tmp/104d231a79f14ad28422cdb4e1cb5524.lib ",
+   "modules": {
+      "\\mult_booth4": {
+         "num_wires":         1280,
+         "num_wire_bits":     1373,
+         "num_pub_wires":     11,
+         "num_pub_wire_bits": 104,
+         "num_ports":         7,
+         "num_port_bits":     52,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         1345,
+         "num_submodules":       0,
+         "num_cells_by_type": {
+            "$_ANDNOT_": 581,
+            "$_AND_": 25,
+            "$_DFF_P_": 4,
+            "$_NAND_": 12,
+            "$_NOR_": 102,
+            "$_NOT_": 19,
+            "$_ORNOT_": 55,
+            "$_OR_": 290,
+            "$_SDFFE_PP0P_": 48,
+            "$_XNOR_": 75,
+            "$_XOR_": 134
+         }
+      }
+   },
+      "design": {
+         "num_wires":         1280,
+         "num_wire_bits":     1373,
+         "num_pub_wires":     11,
+         "num_pub_wire_bits": 104,
+         "num_ports":         7,
+         "num_port_bits":     52,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         1345,
+         "num_submodules":       0,
+         "num_cells_by_type": {
+            "$_ANDNOT_": 581,
+            "$_AND_": 25,
+            "$_DFF_P_": 4,
+            "$_NAND_": 12,
+            "$_NOR_": 102,
+            "$_NOT_": 19,
+            "$_ORNOT_": 55,
+            "$_OR_": 290,
+            "$_SDFFE_PP0P_": 48,
+            "$_XNOR_": 75,
+            "$_XOR_": 134
+         }
+      }
+}
+

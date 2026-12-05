@@ -1,0 +1,100 @@
+
+===========================================================================
+report_checks -unconstrained
+===========================================================================
+======================= min_tt_025C_1v80 Corner ===================================
+
+Startpoint: rst (input port clocked by clk)
+Endpoint: _1670_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: max
+
+Fanout         Cap        Slew       Delay        Time   Description
+---------------------------------------------------------------------------------------------
+                                  0.000000    0.000000   clock clk (rise edge)
+                                  0.000000    0.000000   clock network delay (propagated)
+                                  8.000000    8.000000 v input external delay
+     1    0.005807    0.015370    0.009908    8.009908 v rst (in)
+                                                         rst (net)
+                      0.015371    0.000000    8.009908 v input25/A (sky130_fd_sc_hd__clkdlybuf4s25_1)
+     3    0.014880    0.119806    0.313906    8.323813 v input25/X (sky130_fd_sc_hd__clkdlybuf4s25_1)
+                                                         net25 (net)
+                      0.119806    0.000138    8.323952 v _0811_/A (sky130_fd_sc_hd__inv_2)
+     2    0.016874    0.086318    0.124594    8.448545 ^ _0811_/Y (sky130_fd_sc_hd__inv_2)
+                                                         _0053_ (net)
+                      0.086318    0.000187    8.448732 ^ fanout128/A (sky130_fd_sc_hd__clkdlybuf4s25_1)
+    10    0.073127    0.727404    0.774166    9.222898 ^ fanout128/X (sky130_fd_sc_hd__clkdlybuf4s25_1)
+                                                         net128 (net)
+                      0.727404    0.000046    9.222944 ^ fanout127/A (sky130_fd_sc_hd__clkdlybuf4s25_1)
+     7    0.032909    0.332732    0.601170    9.824114 ^ fanout127/X (sky130_fd_sc_hd__clkdlybuf4s25_1)
+                                                         net127 (net)
+                      0.332732    0.000183    9.824297 ^ fanout126/A (sky130_fd_sc_hd__clkdlybuf4s25_1)
+    10    0.041735    0.418787    0.611920   10.436217 ^ fanout126/X (sky130_fd_sc_hd__clkdlybuf4s25_1)
+                                                         net126 (net)
+                      0.418787    0.000360   10.436577 ^ fanout125/A (sky130_fd_sc_hd__clkdlybuf4s25_1)
+    10    0.041098    0.412692    0.619819   11.056396 ^ fanout125/X (sky130_fd_sc_hd__clkdlybuf4s25_1)
+                                                         net125 (net)
+                      0.412692    0.000382   11.056778 ^ _0814_/A (sky130_fd_sc_hd__and3_2)
+     1    0.004042    0.053730    0.276324   11.333102 ^ _0814_/X (sky130_fd_sc_hd__and3_2)
+                                                         _0001_ (net)
+                      0.053730    0.000055   11.333157 ^ _1670_/D (sky130_fd_sc_hd__dfxtp_2)
+                                             11.333157   data arrival time
+
+                                 40.000000   40.000000   clock clk (rise edge)
+                                  0.000000   40.000000   clock source latency
+     1    0.023862    0.112923    0.074099   40.074100 ^ clk (in)
+                                                         clk (net)
+                      0.112931    0.000000   40.074100 ^ clkbuf_0_clk/A (sky130_fd_sc_hd__clkbuf_16)
+     8    0.088594    0.104809    0.191999   40.266098 ^ clkbuf_0_clk/X (sky130_fd_sc_hd__clkbuf_16)
+                                                         clknet_0_clk (net)
+                      0.104881    0.002387   40.268486 ^ clkbuf_3_0__f_clk/A (sky130_fd_sc_hd__clkbuf_16)
+     7    0.017527    0.039795    0.137778   40.406265 ^ clkbuf_3_0__f_clk/X (sky130_fd_sc_hd__clkbuf_16)
+                                                         clknet_3_0__leaf_clk (net)
+                      0.039795    0.000362   40.406628 ^ _1670_/CLK (sky130_fd_sc_hd__dfxtp_2)
+                                 -0.250000   40.156628   clock uncertainty
+                                  0.000000   40.156628   clock reconvergence pessimism
+                                 -0.061693   40.094933   library setup time
+                                             40.094933   data required time
+---------------------------------------------------------------------------------------------
+                                             40.094933   data required time
+                                            -11.333157   data arrival time
+---------------------------------------------------------------------------------------------
+                                             28.761776   slack (MET)
+
+
+
+
+===========================================================================
+report_checks --slack_max -0.01
+============================================================================
+======================= min_tt_025C_1v80 Corner ===================================
+
+No paths found.
+
+
+===========================================================================
+ report_check_types -max_slew -max_cap -max_fanout -violators
+============================================================================
+======================= min_tt_025C_1v80 Corner ===================================
+
+
+
+===========================================================================
+report_parasitic_annotation -report_unannotated
+============================================================================
+Found 4 unannotated drivers.
+ clkload0/X
+ clkload1/X
+ clkload2/X
+ clkload3/X
+Found 0 partially unannotated drivers.
+
+===========================================================================
+max slew violation count 0
+max fanout violation count 0
+max cap violation count 0
+============================================================================
+
+===========================================================================
+check_setup -verbose -unconstrained_endpoints -multiple_clock -no_clock -no_input_delay -loops -generated_clocks
+===========================================================================

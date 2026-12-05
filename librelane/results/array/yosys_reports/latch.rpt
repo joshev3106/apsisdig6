@@ -1,0 +1,7 @@
+
+19. Executing PROC_DLATCH pass (convert process syncs to latches).
+No latch inferred for signal `$paramod\array_mult\N=s32'00000000000000000000000000001100.\i' from process `$paramod\array_mult\N=s32'00000000000000000000000000001100.$proc$/home/hype_g12/apsisdig6/src/array_mult.sv:9$10'.
+No latch inferred for signal `$paramod\array_mult\N=s32'00000000000000000000000000001100.\acc' from process `$paramod\array_mult\N=s32'00000000000000000000000000001100.$proc$/home/hype_g12/apsisdig6/src/array_mult.sv:9$10'.
+No latch inferred for signal `$paramod\array_mult\N=s32'00000000000000000000000000001100.\row' from process `$paramod\array_mult\N=s32'00000000000000000000000000001100.$proc$/home/hype_g12/apsisdig6/src/array_mult.sv:9$10'.
+No latch inferred for signal `$paramod\array_mult\N=s32'00000000000000000000000000001100.\j' from process `$paramod\array_mult\N=s32'00000000000000000000000000001100.$proc$/home/hype_g12/apsisdig6/src/array_mult.sv:9$10'.
+No latch inferred for signal `$paramod$117bad94a7fb4898766cc9000af98af96e7fdd0b\mult_top.\next' from process `$paramod$117bad94a7fb4898766cc9000af98af96e7fdd0b\mult_top.$proc$/home/hype_g12/apsisdig6/src/mult_top.sv:26$5'.

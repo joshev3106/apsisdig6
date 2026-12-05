@@ -1,0 +1,8 @@
+
+19. Executing PROC_DLATCH pass (convert process syncs to latches).
+No latch inferred for signal `$paramod\booth4_mult\N=s32'00000000000000000000000000001100.\acc' from process `$paramod\booth4_mult\N=s32'00000000000000000000000000001100.$proc$/home/hype_g12/apsisdig6/src/booth4_mult.sv:11$10'.
+No latch inferred for signal `$paramod\booth4_mult\N=s32'00000000000000000000000000001100.\pp' from process `$paramod\booth4_mult\N=s32'00000000000000000000000000001100.$proc$/home/hype_g12/apsisdig6/src/booth4_mult.sv:11$10'.
+No latch inferred for signal `$paramod\booth4_mult\N=s32'00000000000000000000000000001100.\a1' from process `$paramod\booth4_mult\N=s32'00000000000000000000000000001100.$proc$/home/hype_g12/apsisdig6/src/booth4_mult.sv:11$10'.
+No latch inferred for signal `$paramod\booth4_mult\N=s32'00000000000000000000000000001100.\a2' from process `$paramod\booth4_mult\N=s32'00000000000000000000000000001100.$proc$/home/hype_g12/apsisdig6/src/booth4_mult.sv:11$10'.
+No latch inferred for signal `$paramod\booth4_mult\N=s32'00000000000000000000000000001100.\k' from process `$paramod\booth4_mult\N=s32'00000000000000000000000000001100.$proc$/home/hype_g12/apsisdig6/src/booth4_mult.sv:11$10'.
+No latch inferred for signal `$paramod$e1818b2a6217339bf3a1ca7ca07e3423c78e2e40\mult_top.\next' from process `$paramod$e1818b2a6217339bf3a1ca7ca07e3423c78e2e40\mult_top.$proc$/home/hype_g12/apsisdig6/src/mult_top.sv:26$5'.

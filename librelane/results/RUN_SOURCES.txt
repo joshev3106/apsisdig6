@@ -1,0 +1,2 @@
+array <- /home/hype_g12/apsisdig6/librelane/array/runs/RUN_2026-12-05_18-48-23
+booth4 <- /home/hype_g12/apsisdig6/librelane/booth4/runs/RUN_2026-12-05_18-53-00

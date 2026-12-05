@@ -1,0 +1,100 @@
+
+===========================================================================
+report_checks -unconstrained
+===========================================================================
+======================= max_ff_n40C_1v95 Corner ===================================
+
+Startpoint: rst (input port clocked by clk)
+Endpoint: _1670_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: max
+
+Fanout         Cap        Slew       Delay        Time   Description
+---------------------------------------------------------------------------------------------
+                                  0.000000    0.000000   clock clk (rise edge)
+                                  0.000000    0.000000   clock network delay (propagated)
+                                  8.000000    8.000000 v input external delay
+     1    0.006798    0.011151    0.006704    8.006704 v rst (in)
+                                                         rst (net)
+                      0.011163    0.000000    8.006704 v input25/A (sky130_fd_sc_hd__clkdlybuf4s25_1)
+     3    0.016113    0.088445    0.211983    8.218687 v input25/X (sky130_fd_sc_hd__clkdlybuf4s25_1)
+                                                         net25 (net)
+                      0.088452    0.000867    8.219554 v _0811_/A (sky130_fd_sc_hd__inv_2)
+     2    0.019860    0.075693    0.095874    8.315429 ^ _0811_/Y (sky130_fd_sc_hd__inv_2)
+                                                         _0053_ (net)
+                      0.075719    0.001191    8.316620 ^ fanout128/A (sky130_fd_sc_hd__clkdlybuf4s25_1)
+    10    0.083943    0.621114    0.603134    8.919754 ^ fanout128/X (sky130_fd_sc_hd__clkdlybuf4s25_1)
+                                                         net128 (net)
+                      0.621114    0.000269    8.920023 ^ fanout127/A (sky130_fd_sc_hd__clkdlybuf4s25_1)
+     7    0.037898    0.285721    0.394713    9.314736 ^ fanout127/X (sky130_fd_sc_hd__clkdlybuf4s25_1)
+                                                         net127 (net)
+                      0.285727    0.001733    9.316469 ^ fanout126/A (sky130_fd_sc_hd__clkdlybuf4s25_1)
+    10    0.047130    0.354369    0.437178    9.753647 ^ fanout126/X (sky130_fd_sc_hd__clkdlybuf4s25_1)
+                                                         net126 (net)
+                      0.354481    0.001989    9.755635 ^ fanout125/A (sky130_fd_sc_hd__clkdlybuf4s25_1)
+    10    0.048131    0.361640    0.443132   10.198768 ^ fanout125/X (sky130_fd_sc_hd__clkdlybuf4s25_1)
+                                                         net125 (net)
+                      0.361664    0.002618   10.201385 ^ _0814_/A (sky130_fd_sc_hd__and3_2)
+     1    0.004673    0.040899    0.156925   10.358311 ^ _0814_/X (sky130_fd_sc_hd__and3_2)
+                                                         _0001_ (net)
+                      0.040899    0.000206   10.358517 ^ _1670_/D (sky130_fd_sc_hd__dfxtp_2)
+                                             10.358517   data arrival time
+
+                                 40.000000   40.000000   clock clk (rise edge)
+                                  0.000000   40.000000   clock source latency
+     1    0.026107    0.092015    0.060698   40.060699 ^ clk (in)
+                                                         clk (net)
+                      0.092057    0.000000   40.060699 ^ clkbuf_0_clk/A (sky130_fd_sc_hd__clkbuf_16)
+     8    0.094740    0.085427    0.133490   40.194187 ^ clkbuf_0_clk/X (sky130_fd_sc_hd__clkbuf_16)
+                                                         clknet_0_clk (net)
+                      0.086541    0.007365   40.201553 ^ clkbuf_3_0__f_clk/A (sky130_fd_sc_hd__clkbuf_16)
+     7    0.019137    0.031308    0.093838   40.295391 ^ clkbuf_3_0__f_clk/X (sky130_fd_sc_hd__clkbuf_16)
+                                                         clknet_3_0__leaf_clk (net)
+                      0.031336    0.001492   40.296883 ^ _1670_/CLK (sky130_fd_sc_hd__dfxtp_2)
+                                 -0.250000   40.046883   clock uncertainty
+                                  0.000000   40.046883   clock reconvergence pessimism
+                                 -0.032419   40.014465   library setup time
+                                             40.014465   data required time
+---------------------------------------------------------------------------------------------
+                                             40.014465   data required time
+                                            -10.358517   data arrival time
+---------------------------------------------------------------------------------------------
+                                             29.655949   slack (MET)
+
+
+
+
+===========================================================================
+report_checks --slack_max -0.01
+============================================================================
+======================= max_ff_n40C_1v95 Corner ===================================
+
+No paths found.
+
+
+===========================================================================
+ report_check_types -max_slew -max_cap -max_fanout -violators
+============================================================================
+======================= max_ff_n40C_1v95 Corner ===================================
+
+
+
+===========================================================================
+report_parasitic_annotation -report_unannotated
+============================================================================
+Found 4 unannotated drivers.
+ clkload0/X
+ clkload1/X
+ clkload2/X
+ clkload3/X
+Found 0 partially unannotated drivers.
+
+===========================================================================
+max slew violation count 0
+max fanout violation count 0
+max cap violation count 0
+============================================================================
+
+===========================================================================
+check_setup -verbose -unconstrained_endpoints -multiple_clock -no_clock -no_input_delay -loops -generated_clocks
+===========================================================================
