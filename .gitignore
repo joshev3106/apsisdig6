@@ -4,3 +4,4 @@ obj_dir/
 __pycache__/
 librelane/**/runs/
 result.zip
+fpga/reports/*.json
