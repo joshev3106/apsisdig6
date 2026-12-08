@@ -7,7 +7,7 @@ Tugas Besar Aplikasi Sistem Digital, Tema 05: Arithmetic & Computing Units.
 |---|---|
 | Joshev Imanuel Vivo Gedoan | RTL designer |
 | Dwi Yudha Kartika Putransyah | Verification engineer |
-| (isi) | Physical designer |
+| Mohamad Gilang Permana | Physical designer |
 
 ## Deskripsi
 Dua core multiplier signed dengan antarmuka dan FSM yang sama (IDLE, LOAD, COMPUTE, DONE),
