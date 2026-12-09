@@ -68,4 +68,4 @@ Kebutuhan: Icarus Verilog, Verilator, Python 3, Yosys, nextpnr-ice40, dan LibreL
 - [x] FPGA: sintesis dan place-and-route iCE40 HX8K (resource, Fmax)
 - [x] LibreLane Sky130 untuk kedua core: DRC 0, LVS bersih, tanpa pelanggaran setup dan hold
 - [x] Analisis log dan perbandingan FPGA vs ASIC
-- [x] Laporan akhir, slide, AI-use statement
+- [ ] Laporan akhir, slide, AI-use statement
